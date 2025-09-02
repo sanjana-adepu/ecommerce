@@ -281,8 +281,10 @@ export const processPayment = async (req, res) => {
             const order = new Order({
                 products: cart,
                 payment: result,
-                buyer: req.auth._id,
+                buyer: req.user._id,
             }).save();
+
+            decrementQuantity(cart);
             res.json({ ok: true });
         } else {
           res.status(500).send(error);
@@ -292,4 +294,22 @@ export const processPayment = async (req, res) => {
   } catch (err) {
     console.log(err);
   }
+};
+
+const decrementQuantity = async (cart) => {
+    try{
+        //build mongo query
+        const bulkOps = cart.map((item) => {
+            return {
+                updateOne: {
+                    filter: {_id: item._id},
+                    update: {$inc: {quantity: -0, sold: +1}},
+                },
+            };
+        });
+        const updated = await Product.bulkWrite(bulkOps, {});
+        console.log("QUANTITY DECREMENTED & SOLD INCREMENTED", updated);
+    }catch(err){
+        console.log(err);
+    }
 };

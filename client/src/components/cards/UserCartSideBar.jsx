@@ -47,13 +47,12 @@ export default function UserCartSideBar() {
     try{
       setLoading(true);
       const {nonce} = await instance.requestPaymentMethod();
-      // console.log(nonce);
 
       const {data} = await axios.post("/braintree/payment", {
         nonce,
         cart,
       });
-      
+      setLoading(false);
       localStorage.removeItem("cart");
       setCart([]);
       navigate("/dashboard/user/orders");

@@ -1,7 +1,7 @@
 import moment from "moment";
 import { useCart } from "../../context/cart";
 
-export default function ProductCardHorizontal({p}) {
+export default function ProductCardHorizontal({p, remove=true}) {
     const [cart, setCart] = useCart();
 
       const removeFromCart = (productId) => {
@@ -55,12 +55,14 @@ export default function ProductCardHorizontal({p}) {
                 Listed {moment(p.createdAt).fromNow()}
                 </small>
             </p>
-            <p 
-            className="text-danger mb-2 pointer"
-            onClick={() => removeFromCart(p._id)}
-            >
-                Remove
-            </p>
+            {remove && (
+                <p 
+                className="text-danger mb-2 pointer"
+                onClick={() => removeFromCart(p._id)}
+                >
+                    Remove
+                </p>
+            )}
             </div>
         </div>
         </div>
