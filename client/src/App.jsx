@@ -20,6 +20,7 @@ import ProductView from './pages/ProductView.jsx';
 import CategoriesList from './pages/CategoriesList.jsx';
 import CategoryView from './pages/CategoryView.jsx';
 import Cart from './pages/Cart.jsx';
+import AdminOrders from './pages/admin/Orders.jsx';
 
 const PageNotFound = () => {
   return (
@@ -54,6 +55,7 @@ export default function App() {
           <Route path="admin/product" element={<AdminProduct />} />
           <Route path="admin/products" element={<AdminProducts />} />
           <Route path="admin/product/update/:slug" element={<AdminProductUpdate />} />
+          <Route path="admin/orders" element={<AdminOrders />} />
         </Route>
       </Route>
         <Route path="*" element={<PageNotFound/>} replace/>
