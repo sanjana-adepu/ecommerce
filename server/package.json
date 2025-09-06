@@ -22,6 +22,7 @@
   },
   "homepage": "https://github.com/sanjana-adepu/ecommerce-server#readme",
   "dependencies": {
+    "@sendgrid/mail": "^8.1.5",
     "bcrypt": "^6.0.0",
     "braintree": "^3.33.1",
     "cors": "^2.8.5",
