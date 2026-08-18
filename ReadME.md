@@ -4,19 +4,18 @@ A full-stack e-commerce website built using the MERN stack — **MongoDB, Expres
 
 ---
 
-## 🚀 Features
+## Features
 
-- 🔐 User Authentication (JWT-based)
-- 🛍️ Product Listing and Categories
-- 🛒 Shopping Cart and Checkout
-- 📦 Order Management
-- 📈 Admin Dashboard
-- 💬 Product Reviews and Ratings
-- 📱 Responsive Design (Tailwind CSS or Bootstrap)
+- User Authentication (JWT-based)
+- Product Listing and Categories
+- Shopping Cart and Checkout
+- Order Management
+- Admin Dashboard
+- Responsive Design 
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Frontend**
 - React.js
@@ -33,7 +32,7 @@ A full-stack e-commerce website built using the MERN stack — **MongoDB, Expres
 
 ---
 
-## 📁 Folder Structure
+## Folder Structure
 
 /client → React frontend
 /server → Node.js + Express backend
@@ -42,7 +41,7 @@ A full-stack e-commerce website built using the MERN stack — **MongoDB, Expres
 
 ---
 
-🙋‍♀️ Author
+Author
 Sanjana Adepu
 
 
